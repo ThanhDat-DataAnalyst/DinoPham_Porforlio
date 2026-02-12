@@ -88,15 +88,18 @@ export default function HomePage() {
               Graduating as <strong>Valedictorian</strong> with a{" "}
               <strong>B.Eng in Information Systems</strong> from the University
               of Information Technology (UIT – VNU-HCM), with full scholarship
-              for 6 out of 8 terms. Published <strong>2 AI Research Papers</strong>{" "}
-              (2023 &amp; 2024).
+              for 6 out of 8 terms. Published{" "}
+              <strong>2 AI Research Papers</strong> (2023 &amp; 2024).
             </p>
             <p className="text-slate-600 dark:text-slate-400 mb-8">
               Currently at <strong>Colgate-Palmolive Vietnam</strong>, I build
               robust data pipelines and analytical frameworks — from MRO
-              consumption analysis to material lifetime optimization. Previously
-              drove supply chain &amp; marketing strategy at KAMEREO and data
-              quality initiatives at Asia Commercial Bank.
+              consumption analysis to material lifetime optimization. In
+              parallel, I serve as a{" "}
+              <strong>Part-time Teaching Assistant</strong> for SQL/Data Analyst
+              courses at <strong>TheHauData</strong>. Previously drove supply
+              chain &amp; marketing strategy at KAMEREO and data quality
+              initiatives at Asia Commercial Bank.
             </p>
           </div>
           <div className="flex flex-wrap gap-4 mt-8">
@@ -104,7 +107,9 @@ export default function HomePage() {
               <span className="material-symbols-outlined text-primary">
                 location_on
               </span>
-              <span className="text-sm font-medium">Ho Chi Minh City, Vietnam</span>
+              <span className="text-sm font-medium">
+                Ho Chi Minh City, Vietnam
+              </span>
             </div>
             <div className="glass-panel px-5 py-3 rounded-2xl flex items-center gap-3 text-slate-700 dark:text-slate-200 shadow-sm hover:shadow-md transition-all cursor-default">
               <span className="material-symbols-outlined text-primary">
@@ -308,6 +313,13 @@ export default function HomePage() {
             active
           />
           <TimelineItem
+            period="Nov 2025 – Present"
+            title="Part-time Teaching Assistant — SQL / Data Analyst"
+            company="TheHauData"
+            description="Assisting in teaching SQL and Data Analyst courses. Supporting students with hands-on exercises, query optimization, and real-world data analysis projects."
+            active
+          />
+          <TimelineItem
             period="Jan 2025 – Nov 2025"
             title="Data Analyst Executive"
             company="KAMEREO"
@@ -443,9 +455,7 @@ function TimelineItem({ period, title, company, description, active, last }) {
       </div>
       <div
         className={`md:w-3/4 relative ${
-          !last
-            ? "pb-8 border-b border-stone-100 dark:border-stone-800"
-            : ""
+          !last ? "pb-8 border-b border-stone-100 dark:border-stone-800" : ""
         }`}
       >
         <div
