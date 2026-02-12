@@ -3,7 +3,7 @@ import Link from "next/link";
 export const metadata = {
   title: "About Dino Phạm — Data Analytics Engineer",
   description:
-    "Phạm Thành Đạt (Dino Phạm) — Data Analytics Engineer at Colgate-Palmolive Vietnam. UIT Valedictorian. Python, SQL, BigQuery, Power BI expert.",
+    "Phạm Thành Đạt (Dino Phạm) — Data Analytics Engineer at Colgate-Palmolive Vietnam. UIT Valedictorian. B.Eng Information Systems. IELTS 7.5.",
 };
 
 export default function HomePage() {
@@ -25,8 +25,8 @@ export default function HomePage() {
             <div className="relative h-full w-full rounded-lg overflow-hidden shadow-2xl shadow-primary/10 border border-white/20 dark:border-white/5 transition-transform duration-500 hover:scale-[1.02]">
               <img
                 alt="Portrait of Dino Phạm"
-                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-out"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6nJHTIsIzuqWEOydxqfyqhRy6fU6RgGaoeYCTjbqK4OaaFn67Sh4lw_eqqYtbFTZeKcS4knKmanL5-OUpOhWkn-0bAaw74OgjRo7OrmYzZIw48an916q9310t9TMnTbAFqyX5YaNk3Km65K9AdOYWuDcPYopGJ1kXg_dd-RSjMdqOw3dpWzzcyY8Bgj0XspBZ5jXeIBstEh5KegxooTIDViBZGhxIs-WfR4z9bIqUWhxuPinvGXnas4aKPN7RPK4O72JcY0FaFT0"
+                className="w-full h-full object-cover transition-all duration-700 ease-out"
+                src="/images/avatar.png"
               />
               <div className="absolute bottom-6 left-6 right-6 p-6 glass-panel rounded-lg shadow-[0_8px_32px_0_rgba(255,92,0,0.1)] backdrop-blur-md">
                 <div className="flex justify-between items-end">
@@ -74,28 +74,29 @@ export default function HomePage() {
           </h1>
           <div className="prose prose-lg prose-slate dark:prose-invert max-w-none">
             <p className="text-xl text-slate-600 dark:text-slate-300 leading-relaxed font-light mb-6">
-              I believe the best data work happens when{" "}
+              A dedicated Data Analytics Engineer turning raw data into{" "}
+              <strong className="text-primary font-medium">
+                business decisions
+              </strong>{" "}
+              with{" "}
               <strong className="text-primary font-medium">
                 technical precision
-              </strong>{" "}
-              meets{" "}
-              <strong className="text-primary font-medium">
-                business understanding
               </strong>
               .
             </p>
             <p className="text-slate-600 dark:text-slate-400 mb-6">
-              Graduating as <strong>Valedictorian</strong> from the University
-              of Information Technology (UIT – VNU-HCM), I developed a deep
-              foundation in data structures, database management, and analytical
-              systems that I bring to every project.
+              Graduating as <strong>Valedictorian</strong> with a{" "}
+              <strong>B.Eng in Information Systems</strong> from the University
+              of Information Technology (UIT – VNU-HCM), with full scholarship
+              for 6 out of 8 terms. Published <strong>2 AI Research Papers</strong>{" "}
+              (2023 &amp; 2024).
             </p>
             <p className="text-slate-600 dark:text-slate-400 mb-8">
-              Today at <strong>Colgate-Palmolive Vietnam</strong>, I build
-              robust data pipelines, create analytical frameworks, and transform
-              raw data into the actionable insights that drive real business
-              decisions — from MRO consumption analysis to material lifetime
-              optimization.
+              Currently at <strong>Colgate-Palmolive Vietnam</strong>, I build
+              robust data pipelines and analytical frameworks — from MRO
+              consumption analysis to material lifetime optimization. Previously
+              drove supply chain &amp; marketing strategy at KAMEREO and data
+              quality initiatives at Asia Commercial Bank.
             </p>
           </div>
           <div className="flex flex-wrap gap-4 mt-8">
@@ -103,7 +104,7 @@ export default function HomePage() {
               <span className="material-symbols-outlined text-primary">
                 location_on
               </span>
-              <span className="text-sm font-medium">Ho Chi Minh, Vietnam</span>
+              <span className="text-sm font-medium">Ho Chi Minh City, Vietnam</span>
             </div>
             <div className="glass-panel px-5 py-3 rounded-2xl flex items-center gap-3 text-slate-700 dark:text-slate-200 shadow-sm hover:shadow-md transition-all cursor-default">
               <span className="material-symbols-outlined text-primary">
@@ -117,6 +118,12 @@ export default function HomePage() {
               </span>
               <span className="text-sm font-medium">UIT Valedictorian 🎓</span>
             </div>
+            <div className="glass-panel px-5 py-3 rounded-2xl flex items-center gap-3 text-slate-700 dark:text-slate-200 shadow-sm hover:shadow-md transition-all cursor-default">
+              <span className="material-symbols-outlined text-primary">
+                translate
+              </span>
+              <span className="text-sm font-medium">IELTS 7.5</span>
+            </div>
           </div>
         </div>
       </section>
@@ -128,33 +135,33 @@ export default function HomePage() {
             My Toolkit
           </span>
           <h2 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white">
-            Tech Stack Transparency
+            Skills &amp; Technologies
           </h2>
           <p className="mt-4 text-slate-500 dark:text-slate-400 text-lg">
-            I choose tools that prioritize reliability, scalability, and clear
-            insights.
+            From data engineering to visualization — the tools I use daily to
+            deliver impact.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <TechCard
+            icon="query_stats"
+            iconBg="bg-blue-50 dark:bg-blue-900/20"
+            iconColor="text-blue-600 dark:text-blue-400"
+            title="SQL"
+            tag="Core"
+            description="Expert-level SQL across BigQuery, MS SQL Server, and PostgreSQL. Complex analytical queries, window functions, CTEs, and data modeling at scale."
+            barColor="bg-blue-500"
+            barWidth="w-[98%]"
+          />
           <TechCard
             icon="terminal"
             iconBg="bg-orange-50 dark:bg-orange-900/20"
             iconColor="text-primary"
             title="Python"
             tag="Analytics"
-            description="Pandas, NumPy, and automation scripts. From data wrangling to building analytical frameworks for MRO consumption analysis and predictive models."
+            description="Pandas, NumPy, PySpark, and Machine/Deep Learning. From data wrangling and automation to building predictive models and AI research."
             barColor="bg-primary"
             barWidth="w-[95%]"
-          />
-          <TechCard
-            icon="query_stats"
-            iconBg="bg-blue-50 dark:bg-blue-900/20"
-            iconColor="text-blue-600 dark:text-blue-400"
-            title="SQL & BigQuery"
-            tag="Data Warehouse"
-            description="My native language. Expert-level BigQuery for large-scale data processing, complex analytical queries, and building robust data models."
-            barColor="bg-blue-500"
-            barWidth="w-[98%]"
           />
           <TechCard
             icon="dashboard"
@@ -162,53 +169,127 @@ export default function HomePage() {
             iconColor="text-purple-600 dark:text-purple-400"
             title="Power BI & Looker"
             tag="Visualization"
-            description="Building executive dashboards, CM1 reports, ABC Analysis, and P&L reports that stakeholders actually use to make decisions."
+            description="Building executive dashboards, CM1 reports, ABC Analysis, and P&L reports that drive real business decisions."
             barColor="bg-purple-500"
             barWidth="w-[92%]"
           />
           <TechCard
-            icon="code"
+            icon="cloud"
             iconBg="bg-green-50 dark:bg-green-900/20"
             iconColor="text-green-600 dark:text-green-400"
-            title="Google Apps Script"
-            tag="Automation"
-            description="Automating complex business workflows — from logistics calculations to shipper incentive programs and operational reporting."
+            title="Google Cloud & BigQuery"
+            tag="Cloud"
+            description="Data warehousing, ETL pipelines, and large-scale analytics on Google Cloud Platform. BigQuery expert for enterprise data processing."
             barColor="bg-green-500"
-            barWidth="w-[88%]"
+            barWidth="w-[90%]"
           />
           <TechCard
-            icon="call_split"
+            icon="code"
             iconBg="bg-red-50 dark:bg-red-900/20"
             iconColor="text-red-600 dark:text-red-400"
-            title="Git & CI/CD"
-            tag="Version Control"
-            description="Engineering rigor for analytics. Version-controlled pipelines, automated testing, and reproducible data workflows."
+            title="R & JavaScript"
+            tag="Programming"
+            description="Statistical analysis in R. Full-stack web with JavaScript, Java, HTML/CSS. Google Apps Script for workflow automation."
             barColor="bg-red-500"
             barWidth="w-[85%]"
           />
-          {/* Communication */}
-          <div className="group relative bg-primary/5 dark:bg-primary/10 rounded-2xl p-8 border border-primary/20 shadow-sm hover:shadow-xl hover:shadow-primary/20 transition-all duration-300 hover:-translate-y-1">
-            <div className="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
-              <span className="material-symbols-outlined text-8xl text-primary">
-                psychology
-              </span>
+          <TechCard
+            icon="psychology"
+            iconBg="bg-amber-50 dark:bg-amber-900/20"
+            iconColor="text-amber-600 dark:text-amber-400"
+            title="ML / AI & Big Data"
+            tag="Advanced"
+            description="Machine & Deep Learning models, PySpark, Hadoop. Published 2 AI Research Papers (2023 & 2024). Data Mining algorithms for business insights."
+            barColor="bg-amber-500"
+            barWidth="w-[88%]"
+          />
+        </div>
+
+        {/* Certifications & Awards */}
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="bg-white dark:bg-neutral-surface-dark rounded-2xl p-8 border border-stone-200 dark:border-stone-800 shadow-sm">
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
+                <span className="material-symbols-outlined text-primary">
+                  verified
+                </span>
+              </div>
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                Certifications
+              </h3>
             </div>
-            <div className="w-12 h-12 rounded-2xl bg-primary text-white flex items-center justify-center mb-6 shadow-lg shadow-primary/30">
-              <span className="material-symbols-outlined">translate</span>
+            <ul className="space-y-3">
+              <li className="flex items-start gap-3">
+                <span className="material-symbols-outlined text-primary text-sm mt-1">
+                  check_circle
+                </span>
+                <span className="text-slate-600 dark:text-slate-400 text-sm">
+                  Google Data Analytics Specialization
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="material-symbols-outlined text-primary text-sm mt-1">
+                  check_circle
+                </span>
+                <span className="text-slate-600 dark:text-slate-400 text-sm">
+                  Foundations of Business Intelligence
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="material-symbols-outlined text-primary text-sm mt-1">
+                  check_circle
+                </span>
+                <span className="text-slate-600 dark:text-slate-400 text-sm">
+                  IELTS 7.5 (Academic)
+                </span>
+              </li>
+            </ul>
+          </div>
+          <div className="bg-white dark:bg-neutral-surface-dark rounded-2xl p-8 border border-stone-200 dark:border-stone-800 shadow-sm">
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
+                <span className="material-symbols-outlined text-primary">
+                  emoji_events
+                </span>
+              </div>
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                Awards &amp; Honors
+              </h3>
             </div>
-            <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-3 flex items-center gap-2">
-              Languages
-              <span className="text-xs font-normal px-2 py-0.5 rounded-full bg-white/50 dark:bg-black/20 text-slate-600 dark:text-slate-300">
-                Communication
-              </span>
-            </h3>
-            <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4">
-              Vietnamese (Native), English (Professional), Chinese (In
-              progress). Bridging stakeholders and data across cultures.
-            </p>
-            <div className="w-full bg-primary/10 rounded-full h-1.5 overflow-hidden">
-              <div className="bg-primary h-full rounded-full w-[100%]"></div>
-            </div>
+            <ul className="space-y-3">
+              <li className="flex items-start gap-3">
+                <span className="material-symbols-outlined text-primary text-sm mt-1">
+                  star
+                </span>
+                <span className="text-slate-600 dark:text-slate-400 text-sm">
+                  Valedictorian (Top Graduate) — UIT VNU-HCM
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="material-symbols-outlined text-primary text-sm mt-1">
+                  star
+                </span>
+                <span className="text-slate-600 dark:text-slate-400 text-sm">
+                  2 AI Research Papers Published (2023 &amp; 2024)
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="material-symbols-outlined text-primary text-sm mt-1">
+                  star
+                </span>
+                <span className="text-slate-600 dark:text-slate-400 text-sm">
+                  Full Scholarship (6/8 terms) &amp; UIT Advance Scholarship
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="material-symbols-outlined text-primary text-sm mt-1">
+                  star
+                </span>
+                <span className="text-slate-600 dark:text-slate-400 text-sm">
+                  Partial Scholarship (2/8 terms)
+                </span>
+              </li>
+            </ul>
           </div>
         </div>
       </section>
@@ -216,7 +297,7 @@ export default function HomePage() {
       {/* Timeline */}
       <section className="mb-32">
         <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-12 border-b border-stone-200 dark:border-stone-800 pb-4">
-          Professional Timeline
+          Work Experience
         </h2>
         <div className="space-y-8">
           <TimelineItem
@@ -227,24 +308,51 @@ export default function HomePage() {
             active
           />
           <TimelineItem
-            period="Jan – Oct 2025"
-            title="Data Analyst"
+            period="Jan 2025 – Nov 2025"
+            title="Data Analyst Executive"
             company="KAMEREO"
-            description="Built and maintained core operational dashboards (CM1, ABC Analysis, P&L reports). Automated complex calculations for logistics and shipper incentive programs."
+            description="Developed dashboards and reports supporting supply chain & marketing strategy. Analyzed trends and high-performing SKUs with Power BI. Built a specialized website for managing pricing. Improved data quality and advised on marketing strategies."
           />
           <TimelineItem
-            period="May – Dec 2024"
-            title="Data Analyst"
+            period="Jul 2024 – Feb 2025"
+            title="Data Analyst (Contract)"
             company="ACB (Asia Commercial Bank)"
-            description='Contributed to the "Data Quality Assessment Enhancement" project, focusing on data integrity and financial reporting standards.'
+            description="Collaborated with Business Units for requirement gathering. Utilized SQL to filter and analyze data for individual use cases. Evaluated and prioritized cases by business impact. Generated reports with actionable insights for informed decision-making."
           />
           <TimelineItem
             period="Education"
-            title="University of Information Technology (UIT – VNU-HCM)"
-            company="Valedictorian (Top Student) 🎓"
-            description="Advanced Data Structures, Database Management, and Analytical Systems. Graduated as the top student of the major."
+            title="B.Eng in Information Systems"
+            company="University of Information Technology — VNU-HCM"
+            description="Valedictorian (Top Graduate). Full Scholarship 6/8 terms. Published 2 AI Research Papers. UIT Advance Scholarship recipient."
             last
           />
+        </div>
+      </section>
+
+      {/* Soft Skills */}
+      <section className="mb-32">
+        <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-12 border-b border-stone-200 dark:border-stone-800 pb-4">
+          Soft Skills
+        </h2>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          {[
+            { icon: "bar_chart", label: "Data Visualization" },
+            { icon: "analytics", label: "Statistical Mindset" },
+            { icon: "forum", label: "Communication" },
+            { icon: "summarize", label: "Reporting & Presentation" },
+          ].map((skill) => (
+            <div
+              key={skill.label}
+              className="bg-white dark:bg-neutral-surface-dark rounded-2xl p-6 border border-stone-200 dark:border-stone-800 shadow-sm text-center hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+            >
+              <span className="material-symbols-outlined text-3xl text-primary mb-3 block">
+                {skill.icon}
+              </span>
+              <span className="text-sm font-bold text-slate-900 dark:text-white">
+                {skill.label}
+              </span>
+            </div>
+          ))}
         </div>
       </section>
 
