@@ -96,9 +96,9 @@ export default function HomePage() {
               robust data pipelines and analytical frameworks — from MRO
               consumption analysis to material lifetime optimization. In
               parallel, I serve as a{" "}
-              <strong>Part-time Teaching Assistant</strong> for SQL/Data Analyst
-              courses at <strong>TheHauData</strong>. Previously drove supply
-              chain &amp; marketing strategy at KAMEREO and data quality
+              <strong>Part-time Teaching Assistant</strong> for SQL &amp; Data
+              Analytics courses at <strong>TheHauData</strong>. Previously drove
+              supply chain &amp; marketing strategy at KAMEREO and data quality
               initiatives at Asia Commercial Bank.
             </p>
           </div>
@@ -309,14 +309,16 @@ export default function HomePage() {
             period="Nov 2025 – Present"
             title="Data Analytics Engineer"
             company="Colgate-Palmolive Vietnam"
+            badge="Full-time"
             description="Developing robust data pipelines and analytical frameworks. Leading projects such as MRO consumption analysis and material lifetime optimization."
             active
           />
           <TimelineItem
             period="Nov 2025 – Present"
-            title="Part-time Teaching Assistant — SQL / Data Analyst"
+            title="Teaching Assistant — SQL &amp; Data Analytics"
             company="TheHauData"
-            description="Assisting in teaching SQL and Data Analyst courses. Supporting students with hands-on exercises, query optimization, and real-world data analysis projects."
+            badge="Part-time"
+            description="Assisting in teaching SQL and Data Analytics courses. Supporting students with hands-on exercises, query optimization, and real-world data analysis projects."
             active
           />
           <TimelineItem
@@ -445,7 +447,7 @@ function TechCard({
   );
 }
 
-function TimelineItem({ period, title, company, description, active, last }) {
+function TimelineItem({ period, title, company, badge, description, active, last }) {
   return (
     <div className="flex flex-col md:flex-row gap-6 md:gap-12 group">
       <div className="md:w-1/4">
@@ -465,9 +467,22 @@ function TimelineItem({ period, title, company, description, active, last }) {
               : "bg-stone-300 dark:bg-stone-700 group-hover:bg-primary transition-all"
           }`}
         ></div>
-        <h3 className="text-xl font-bold text-slate-900 dark:text-white">
-          {title}
-        </h3>
+        <div className="flex items-center gap-3 flex-wrap">
+          <h3 className="text-xl font-bold text-slate-900 dark:text-white">
+            {title}
+          </h3>
+          {badge && (
+            <span
+              className={`text-xs font-semibold px-2.5 py-0.5 rounded-full ${
+                badge === "Full-time"
+                  ? "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400"
+                  : "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400"
+              }`}
+            >
+              {badge}
+            </span>
+          )}
+        </div>
         <p className="text-primary font-medium mb-3">{company}</p>
         <p className="text-slate-600 dark:text-slate-400">{description}</p>
       </div>
